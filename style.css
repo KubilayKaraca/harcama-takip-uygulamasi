@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f2fcf4;
+}
+#kullanici-girisi{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+#ana-baslik{
+    background-color: #258a3d;
+    padding: 30px;
+    margin-bottom: 100px;
+}
+h1{
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+    text-align: left;
+    font-size: 60px;
+    color: white;
+}
+.buton{
+    background-color: #cccfcd;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 3px 6px;
+    border: none;
+}
+.buton:hover{
+    background-color: #a7aba8;
+    cursor: pointer;
+}
+.buton:active{
+    transform: scale(0.95);
+}
+h2{
+    font-weight: 200;
+    font-size: xxx-large;
+}
+.harcama{
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+.harcama:hover{
+    background-color: #ededed;
+    cursor: text;
+}
+.harcama:focus{
+    border: 2px solid #3498db;
+    outline: none;
+}
+#liste-bölümü{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#bakiye{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+.yeni-liste-elemani-bölgesi{
+    display: flex;
+    gap: 20px;
+}
+#harcama-listesi{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#sifirla-butonu{
+    margin-top: 20px;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            Kişisel Harcama Takip Uygulaması
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="ana-baslik">
+            <h1>Kişisel Harcama Takip Uygulaması</h1>
+        </div>
+        
+        <div id="bakiye">
+            <label for="bakiye-ekleme">Lütfen Eklemek İstediğiniz Bakiye Miktarını Girin:</label>
+            <input type="number" id="bakiye-ekleme" class="harcama" placeholder="Örn: 20000">
+            <button id="ekle-butonu2" class="buton">Ekle</button>
+        </div>
+
+        <div id="kullanici-girisi">
+            <h2 id="toplam-bakiye">Toplam Bakiye: 0 TL</h2>
+            <label for="harcama-adi">Lütfen Harcama Adınızı Girin:</label>
+            <input type="text" id="harcama-adi" class="harcama" placeholder="Örn: Mutfak">
+            <label for="harcama-miktari">Lütfen Harcama Miktarınızı Girin:</label>
+            <input type="number" id="harcama-miktari" class="harcama" placeholder="Örn: 1250">
+            <button id="ekle-butonu" class="buton">Ekle</button>  
+            <button id="sifirla-butonu" class="buton">Sıfırla</button>  
+        </div>
+        
+        <div id="liste-bölümü">
+            <ul id="harcama-listesi">
+
+            </ul>
+        </div>
+        <script src="app.js"></script>
+    </body>
+</html>
